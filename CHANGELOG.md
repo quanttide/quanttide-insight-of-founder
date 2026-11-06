@@ -10,6 +10,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- `default/` 四篇（qtfounder-think、人机分工创新、商业安全感、商业模式与摩擦感）与 `fiction/番茄连载机制.md`：自 `data/context` 按资产契约迁入
+
 ### Removed
 
 - `qtgame-war/` 分区（game/ 玩法 1 篇 + code/ 系统设计 13 篇）迁出为独立仓 `quanttide-insight-of-war-gaming`；index、README 与 `myst.yml` 目录同步
