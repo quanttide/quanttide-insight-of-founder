@@ -30,7 +30,7 @@
 - [market/business-security.md](./market/business-security.md)：最小商业接口——可见、可联系、可交换三根线。
 - [work/language.md](./work/language.md)：词与文档两处归属声明，判断交给机器。
 - [work/platform.md](./work/platform.md)：组织要刚性，个人留困惑。
-- [work/business.md](./work/business.md)：带人拆成可交付的训练与验收，不靠意志。
+- [market/business.md](./market/business.md)：带人拆成可交付的训练与验收，不靠意志。
 - [work/reflection-quality.md](./work/reflection-quality.md)：反思质量决定整体质量（假说）。
 - [org/platform.md](./org/platform.md)：三类摩擦各配一个平台能力。
 - [org/qtfounder-think.md](./org/qtfounder-think.md)：日志结构化后是体系的复利资产。
