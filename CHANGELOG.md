@@ -10,6 +10,8 @@
 
 ## [Unreleased]
 
+- `default/显性化与系统涌现.md` 归位，自 context 待归位区迁入
+
 ### Added
 
 - `default/` 四篇（qtfounder-think、人机分工创新、商业安全感、商业模式与摩擦感）与 `fiction/番茄连载机制.md`：自 `data/context` 按资产契约迁入
