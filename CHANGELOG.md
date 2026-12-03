@@ -10,7 +10,7 @@
 
 ## [Unreleased]
 
-- `default/显性化与系统涌现.md` 重写：纠正次序（先调用后日志），收进次序与边界，结论落到「拆一件旧作品当案例」
+- `default/显性化与系统涌现.md` → `default/visibility-and-emergence.md`（改英文名）并重写：纠正次序（先调用后日志），收进次序与边界，结论落到「拆一件旧作品当案例」
 
 - `default/显性化与系统涌现.md` 归位，自 context 待归位区迁入
 
