@@ -10,7 +10,7 @@
 
 ## [Unreleased]
 
-- `work/` 分拆收口：`business.md`（业务）移入 `market/`，README、index 同步
+- `work/` 分拆收口：`business.md`（业务）与 `visibility-and-emergence.md`（库存可见性）移入 `market/`，README、index 同步
 - 目录重组：`default/` 十篇归位——`math/` 新建收 meta、math 两篇，`org/` 收 qtfounder-think、self-reward，`work/` 收四篇，`market/` 新建收 business-security、friction-as-baseline；人机分工创新、商业安全感、商业模式与摩擦感三个中文文件名改英文；README 改为主线＋域导航，index 改为四步论证读法（20 篇全收录）
 - `default/显性化与系统涌现.md` → `default/visibility-and-emergence.md`（改英文名）并重写：纠正次序（先调用后日志），收进次序与边界，结论落到「拆一件旧作品当案例」
 

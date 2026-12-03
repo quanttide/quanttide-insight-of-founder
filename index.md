@@ -26,7 +26,7 @@
 ### 三、落成的机制：写下来就能跑
 
 - [work/random-extraction-mechanism.md](./work/random-extraction-mechanism.md)：随机抽取＋展示＋标注，大问题不需要大动作。
-- [work/visibility-and-emergence.md](./work/visibility-and-emergence.md)：压缩＝可见化＝可传递；先用后记。
+- [market/visibility-and-emergence.md](./market/visibility-and-emergence.md)：压缩＝可见化＝可传递；先用后记。
 - [market/business-security.md](./market/business-security.md)：最小商业接口——可见、可联系、可交换三根线。
 - [work/language.md](./work/language.md)：词与文档两处归属声明，判断交给机器。
 - [work/platform.md](./work/platform.md)：组织要刚性，个人留困惑。
