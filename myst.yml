@@ -8,20 +8,39 @@ project:
   license: CC-BY-4.0
   toc:
     - file: index.md
+    - title: 方法
+      children:
+        - file: math/meta.md
+        - file: math/math.md
+    - title: 市场
+      children:
+        - file: market/index.md
+        - file: market/business.md
+        - file: market/business-security.md
+        - file: market/friction-as-baseline.md
+        - file: market/visibility-and-emergence.md
     - title: 组织
       children:
         - file: org/role.md
         - file: org/replication.md
         - file: org/platform.md
+        - file: org/qtfounder-think.md
+        - file: org/self-reward-origin.md
     - title: 工作
       children:
-        - file: work/business.md
         - file: work/creative.md
+        - file: work/human-ai-division.md
+        - file: work/language.md
         - file: work/platform.md
+        - file: work/random-extraction-mechanism.md
+        - file: work/reflection-quality.md
     - title: 生活
       children:
         - file: life/pressure-and-decision.md
         - file: life/work-life-balance.md
+    - title: 小说
+      children:
+        - file: fiction/番茄连载机制.md
 site:
   template: book-theme
   options:
