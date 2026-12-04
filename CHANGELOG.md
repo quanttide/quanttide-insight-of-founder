@@ -10,6 +10,10 @@
 
 ## [Unreleased]
 
+### Removed
+
+- `fiction/`（番茄连载机制）迁至 quanttide-insight-of-fiction-production
+
 - `market/index.md`：白话总结——我们在商业上关心的四件事与他们是一件事（无路径引用）；myst toc 同步为全量新目录（六域 21 篇）
 - `work/` 分拆收口：`business.md`（业务）与 `visibility-and-emergence.md`（库存可见性）移入 `market/`，README、index 同步
 - 目录重组：`default/` 十篇归位——`math/` 新建收 meta、math 两篇，`org/` 收 qtfounder-think、self-reward，`work/` 收四篇，`market/` 新建收 business-security、friction-as-baseline；人机分工创新、商业安全感、商业模式与摩擦感三个中文文件名改英文；README 改为主线＋域导航，index 改为四步论证读法（20 篇全收录）
